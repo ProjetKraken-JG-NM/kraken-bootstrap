@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   kraken:
-    uses: jgbry/kraken/.github/workflows/kraken.yml@main
+    uses: jgbry/kraken/.github/workflows/kraken.yml@73677b6458a86cc359c1af81cc6e3dc246a1dd85
     secrets:
       KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
 
@@ -67,7 +67,7 @@ jobs:
             exit 1
           fi
           IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}@${DIGEST}"
-          pip install -q pyyaml==6.0.3
+          python3 -m pip install -q -r kraken/scripts/requirements.txt
           python3 kraken/scripts/render_dag.py \
             --manifest kraken.yml \
             --dag-id "$DAG_ID" \
