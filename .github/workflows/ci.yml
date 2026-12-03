@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   kraken:
-    uses: jgbry/kraken/.github/workflows/kraken.yml@73677b6458a86cc359c1af81cc6e3dc246a1dd85
+    uses: ProjetKraken-JG-NM/kraken/.github/workflows/kraken.yml@73677b6458a86cc359c1af81cc6e3dc246a1dd85
     secrets:
       KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
 
